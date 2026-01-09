@@ -1,0 +1,19 @@
+package com.Ecommerce.Login;
+
+import org.testng.annotations.Test;
+
+import com.Ecommerce.GenericLibrary.BaseTest;
+import com.Ecommerce.ObjectRepository.LandingPage;
+import com.Ecommerce.ObjectRepository.LoginPage;
+
+public class LoginTest extends BaseTest {
+
+	@Test
+	public void loginFunctionality() {
+		
+		LandingPage lp = new LandingPage(driver);
+		lp.getLoginLink().click();
+
+	}
+
+}

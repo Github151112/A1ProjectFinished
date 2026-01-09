@@ -1,0 +1,9 @@
+package com.Ecommerce.Login;
+
+import com.Ecommerce.GenericLibrary.BaseTest;
+
+public class LoginTest extends BaseTest {
+	
+	
+
+}

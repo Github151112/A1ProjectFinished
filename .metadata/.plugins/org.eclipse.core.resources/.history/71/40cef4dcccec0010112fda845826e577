@@ -1,0 +1,37 @@
+package com.Ecommerce.AddTOCart;
+
+import org.openqa.selenium.*;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class ShadowRoot {
+
+    public static WebElement getShadowRoot(WebElement host, WebDriver driver) {
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+        return (WebElement) js.executeScript("return arguments[0].shadowRoot", host);
+    }
+
+    public static void main(String[] args) throws InterruptedException {
+
+        WebDriver driver = new ChromeDriver();
+        driver.manage().window().maximize();
+        driver.get("https://demoapps.qspiders.com/ui/shadow?sublist=0");
+
+        // USERNAME SHADOW ROOT
+        WebElement userHost = driver.findElement(By.cssSelector("#userName"));
+        WebElement userShadow = getShadowRoot(userHost, driver);
+        userShadow.findElement(By.cssSelector("input")).sendKeys("aman");
+
+        // EMAIL SHADOW ROOT
+        WebElement emailHost = driver.findElement(By.cssSelector("#email"));
+        WebElement emailShadow = getShadowRoot(emailHost, driver);
+        emailShadow.findElement(By.cssSelector("input")).sendKeys("aman@gmail.com");
+
+        // PASSWORD SHADOW ROOT
+        WebElement passHost = driver.findElement(By.cssSelector("#password"));
+        WebElement passShadow = getShadowRoot(passHost, driver);
+        passShadow.findElement(By.cssSelector("input")).sendKeys("12345");
+
+        Thread.sleep(2000);
+        driver.quit();
+    }
+}

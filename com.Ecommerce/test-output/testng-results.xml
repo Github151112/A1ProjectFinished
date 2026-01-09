@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[server connected sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[database connected successfully]]>
+    </line>
+    <line>
+      <![CDATA[✅ Browser chromelaunched successfully]]>
+    </line>
+    <line>
+      <![CDATA[browser closed sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[✅ Browser chromelaunched successfully]]>
+    </line>
+    <line>
+      <![CDATA[browser closed sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[database closed sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[server closed sucessfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-01-09T14:03:06 IST" name="Suite" finished-at="2026-01-09T14:03:32 IST" duration-ms="26318">
+    <groups>
+      <group name="ST">
+        <method signature="RegisterTest.registerFunctionality()[pri:0, instance:com.Ecommerce.Register.RegisterTest@cecf639]" name="registerFunctionality" class="com.Ecommerce.Register.RegisterTest"/>
+      </group> <!-- ST -->
+      <group name="RT">
+        <method signature="LoginTest.loginFunctionality()[pri:0, instance:com.Ecommerce.Login.LoginTest@6e9a5ed8]" name="loginFunctionality" class="com.Ecommerce.Login.LoginTest"/>
+      </group> <!-- RT -->
+      <group name="FT">
+        <method signature="LoginTest.loginFunctionality()[pri:0, instance:com.Ecommerce.Login.LoginTest@6e9a5ed8]" name="loginFunctionality" class="com.Ecommerce.Login.LoginTest"/>
+      </group> <!-- FT -->
+    </groups>
+    <test started-at="2026-01-09T14:03:06 IST" name="Test" finished-at="2026-01-09T14:03:32 IST" duration-ms="26318">
+      <class name="com.Ecommerce.Login.LoginTest">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:com.Ecommerce.Login.LoginTest@6e9a5ed8]" started-at="2026-01-09T14:03:22 IST" name="launch" finished-at="2026-01-09T14:03:31 IST" duration-ms="8799" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[✅ Browser chromelaunched successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="loginFunctionality()[pri:0, instance:com.Ecommerce.Login.LoginTest@6e9a5ed8]" started-at="2026-01-09T14:03:31 IST" name="loginFunctionality" finished-at="2026-01-09T14:03:32 IST" duration-ms="784" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Demo Web Shop. Logi] but found [Demo Web Shop. Login]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Demo Web Shop. Logi] but found [Demo Web Shop. Login]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at com.Ecommerce.Login.LoginTest.loginFunctionality(LoginTest.java:21)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFunctionality -->
+        <test-method is-config="true" signature="close()[pri:0, instance:com.Ecommerce.Login.LoginTest@6e9a5ed8]" started-at="2026-01-09T14:03:32 IST" name="close" finished-at="2026-01-09T14:03:32 IST" duration-ms="231" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[browser closed sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- com.Ecommerce.Login.LoginTest -->
+      <class name="com.Ecommerce.Register.RegisterTest">
+        <test-method is-config="true" signature="connectServer()[pri:0, instance:com.Ecommerce.Register.RegisterTest@cecf639]" started-at="2026-01-09T14:03:06 IST" name="connectServer" finished-at="2026-01-09T14:03:06 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[server connected sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectServer -->
+        <test-method is-config="true" signature="connectDatabase()[pri:0, instance:com.Ecommerce.Register.RegisterTest@cecf639]" started-at="2026-01-09T14:03:06 IST" name="connectDatabase" finished-at="2026-01-09T14:03:06 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[database connected successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectDatabase -->
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:com.Ecommerce.Register.RegisterTest@cecf639]" started-at="2026-01-09T14:03:06 IST" name="launch" finished-at="2026-01-09T14:03:13 IST" duration-ms="6946" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[✅ Browser chromelaunched successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="registerFunctionality()[pri:0, instance:com.Ecommerce.Register.RegisterTest@cecf639]" started-at="2026-01-09T14:03:13 IST" name="registerFunctionality" finished-at="2026-01-09T14:03:22 IST" duration-ms="8893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerFunctionality -->
+        <test-method is-config="true" signature="close()[pri:0, instance:com.Ecommerce.Register.RegisterTest@cecf639]" started-at="2026-01-09T14:03:22 IST" name="close" finished-at="2026-01-09T14:03:22 IST" duration-ms="338" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[browser closed sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="closeDataBase()[pri:0, instance:com.Ecommerce.Register.RegisterTest@cecf639]" started-at="2026-01-09T14:03:32 IST" name="closeDataBase" finished-at="2026-01-09T14:03:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[database closed sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- closeDataBase -->
+        <test-method is-config="true" signature="closeServer()[pri:0, instance:com.Ecommerce.Register.RegisterTest@cecf639]" started-at="2026-01-09T14:03:32 IST" name="closeServer" finished-at="2026-01-09T14:03:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[server closed sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- closeServer -->
+      </class> <!-- com.Ecommerce.Register.RegisterTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -1,0 +1,28 @@
+package com.Ecommerce.Login;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+import org.testng.asserts.SoftAssert;
+
+import com.Ecommerce.GenericLibrary.BaseTest;
+import com.Ecommerce.ObjectRepository.LandingPage;
+import com.Ecommerce.ObjectRepository.LoginPage;
+
+public class LoginTest extends BaseTest {
+
+	@Test
+	public void loginFunctionality() {
+
+		LandingPage lp = new LandingPage(driver);
+		lp.getLoginLink().click();
+		Assert.assertEquals(driver.getTitle(),"Demo Web Shop. Login");
+		SoftAssert s= new SoftAssert();
+		s.assertEquals(lp.getLogo().isDisplayed(), false);
+		LoginPage ll = new LoginPage(driver);
+		ll.automateLogin("jaikumar@gmail.com", "jai@123");
+		Assert.assertEquals(lp.getLogoutLink().isDisplayed(), true);
+		
+
+	}
+
+}

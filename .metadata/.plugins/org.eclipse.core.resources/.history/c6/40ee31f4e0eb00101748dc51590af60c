@@ -1,0 +1,23 @@
+package com.Ecommerce.GenericLibrary;
+
+public class WebDriverUtility {
+	public static void main(String[] args) {
+		
+		
+		String a = "aman";
+		String b = "singh";
+		
+		a = a+b;
+		
+		b = a.substring(0,a.length()-b.length());
+		
+		
+		System.out.println(a);
+		System.out.println(b);
+		
+		
+		
+		
+	}
+
+}

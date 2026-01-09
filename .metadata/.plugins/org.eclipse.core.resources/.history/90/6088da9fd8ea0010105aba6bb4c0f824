@@ -1,0 +1,30 @@
+package com.Ecommerce.Login;
+
+import org.testng.annotations.DataProvider;
+import org.testng.annotations.Test;
+
+import com.Ecommerce.GenericLibrary.BaseTest;
+import com.Ecommerce.ObjectRepository.LandingPage;
+import com.Ecommerce.ObjectRepository.LoginPage;
+
+public class LoginTest2 extends BaseTest {
+
+	@DataProvider(name = "loginData")
+	public void loginData() {
+
+		Object[][] data = new Object[3][2];
+		data[0][0] = "vijeta@gmail.com"
+
+	}
+
+	@Test
+	public void loginFunctionality() {
+
+		LandingPage lp = new LandingPage(driver);
+		lp.getLoginLink().click();
+		LoginPage ll = new LoginPage(driver);
+		ll.automateLogin("aman@gmail.com", "aman@12345");
+
+	}
+
+}
